@@ -1,0 +1,62 @@
+=== ls -la ~ ===
+total 128
+drwxr-x--- 26 vboxuser vboxuser 4096 Dec  6 07:55 .
+drwxr-xr-x  3 root     root     4096 Oct 29 13:29 ..
+-rw-------  1 vboxuser vboxuser 1397 Dec  6 07:41 .bash_history
+-rw-r--r--  1 vboxuser vboxuser  220 Feb 13  2026 .bash_logout
+-rw-r--r--  1 vboxuser vboxuser 3771 Feb 13  2026 .bashrc
+drwx------ 15 vboxuser vboxuser 4096 Oct 30 05:07 .cache
+drwx------ 15 vboxuser vboxuser 4096 Oct 29 19:12 .config
+-rw-rw-r--  1 vboxuser vboxuser   66 Dec  6 07:55 .gitconfig
+drwx------  2 vboxuser vboxuser 4096 Dec  6 08:09 .gnupg
+drwx------  4 vboxuser vboxuser 4096 Oct 29 15:34 .local
+-rw-r--r--  1 vboxuser vboxuser  807 Feb 13  2026 .profile
+drwx------  2 vboxuser vboxuser 4096 Oct 29 15:34 .ssh
+drwxrwxr-x  2 vboxuser vboxuser 4096 Dec  6 07:49 API
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct 29 15:34 Desktop
+drwxrwxr-x  8 vboxuser vboxuser 4096 Dec  6 07:53 DeveloperPortfolio
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct 29 15:34 Documents
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct 29 15:34 Downloads
+drwxrwxr-x  2 vboxuser vboxuser 4096 Dec  6 07:49 Linux
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct 29 15:34 Music
+drwxr-xr-x  3 vboxuser vboxuser 4096 Oct 30 05:07 Pictures
+drwxrwxr-x  2 vboxuser vboxuser 4096 Dec  6 07:49 Portfolio
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct 29 15:34 Public
+drwxrwxr-x  2 vboxuser vboxuser 4096 Dec  6 07:49 Screenshots
+drwxrwxr-x  2 vboxuser vboxuser 4096 Dec  6 07:49 ShellScripts
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct 29 15:34 Templates
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct 29 15:34 Videos
+drwxrwxr-x  2 vboxuser vboxuser 4096 Oct 30 05:56 cse103_backups
+drwxrwxr-x  4 vboxuser vboxuser 4096 Oct 29 19:14 cse103_lab
+drwxrwxr-x  3 vboxuser vboxuser 4096 Oct 29 19:26 cse103_lb
+drwxrwxr-x  2 vboxuser vboxuser 4096 Oct 30 06:28 cse103_organizer_test
+-rw-rw-r--  1 vboxuser vboxuser  575 Oct 30 06:04 script5_organizer.sh
+drwx------  6 vboxuser vboxuser 4096 Oct 30 06:00 snap
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.2  25756 16812 ?        Ss   07:30   0:05 /usr/lib/systemd/systemd --switched-root --system --deserialize=55
+root           2  0.0  0.0      0     0 ?        S    07:30   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    07:30   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   07:30   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   07:30   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   07:30   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   07:30   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   07:30   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   07:30   0:00 [kworker/0:0H-kblockd]
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.5G  2.2M  1.5G   1% /run
+/dev/sda2        30G  7.7G   21G  28% /
+tmpfs           3.7G     0  3.7G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.7G  8.0K  3.7G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           741M   92K  741M   1% /run/user/1000
+/dev/sr0        6.1G  6.1G     0 100% /run/media/vboxuser/Ubuntu 26.04.1 LTS amd64
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.2Gi       3.8Gi       303Mi       109Mi       2.9Gi       3.4Gi
+Swap:             0B          0B          0B
